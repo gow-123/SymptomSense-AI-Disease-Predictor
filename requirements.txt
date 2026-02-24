@@ -2,4 +2,5 @@ flask
 gunicorn
 scikit-learn
 numpy
+nltk
 pandas
